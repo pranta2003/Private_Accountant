@@ -86,7 +86,7 @@ Commit your changes & push
 Open a Pull Request
 
 📄 License
-This project is licensed under the MIT License — free to use, modify, and share.
+Feel free to use this.  
 
 <div align="center">
 ✨ Made with ❤️ by pranta2003 ✨
